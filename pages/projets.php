@@ -48,7 +48,7 @@ $semestres = [
             'technos'     => ['Cisco Packet Tracer', 'VLANs', 'OSPF', 'NAT', 'DHCP', 'DNS', 'ACL', 'IPv4/IPv6', 'Port Forwarding', 'FTP'],
             'fichiers'    => [
                 ['nom' => 'Rapport de projet', 'url' => 'fichiers/Rapport_SAE_201_TAHON_Alexis.pdf'],
-                ['nom' => 'Fichier Packet Tracer (.pkt)', 'url' => 'fichiers/SAE201.pkt'],
+                ['nom' => 'Fichier Packet Tracer (.pkt)', 'url' => 'fichiers/SAE_201.pkt'],
             ],
         ],
         [
