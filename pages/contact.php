@@ -175,7 +175,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <h4>Disponibilité</h4>
                 <ul>
                     <li><span class="point-vert"></span> Étudiant en BUT R&T — IUT de Blois</li>
-                    <li><span class="point-vert"></span> Disponible pour une alternance dès septembre 2026</li>
+                    <li><span class="point-vert"></span> Disponible pour un stage du 19 avril au 25 juin 2027</li>
                     <li><span class="point-vert"></span> Ouvert aux projets collaboratifs</li>
                     <li><span class="point-vert"></span> Réponse rapide aux messages</li>
                 </ul>

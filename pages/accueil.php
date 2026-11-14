@@ -14,7 +14,7 @@
         <div class="hero-badge">
             <div class="badge-dispo">
                 <span class="point-vert"></span>
-                Disponible pour une alternance
+                Je suis à la recherche d'un stage du 19 avril 2027 au 25 juin 2027 !
             </div>
         </div>
     </div>
@@ -25,9 +25,9 @@
         <div class="bloc-bio">
             <h2>Qui suis-je ?</h2>
             <p>
-                J'ai 19 ans, je vis à Blois et je suis en première année de <strong>BUT R&T</strong>.
-                Avant ça, j'ai eu le bac mention assez bien au lycée Descartes de Tours, avec les spécialités
-                Maths, Physique-Chimie et NSI — c'est là que l'informatique m'a vraiment accroché.
+                J'ai 19 ans, je vis à Blois et je suis en deuxième année de <strong>BUT R&T</strong>, j'ai choisi de suivre le parcours cybersécurité.
+                Avant ça, j'ai eu le bac mention assez bien au lycée Descartes de Tours, avec les spécialités Maths, Physique-Chimie et NSI;
+                c'est là que l'informatique m'a vraiment accroché.
             </p>
             <p>
                 Ce qui me plaît dans les réseaux, c'est que c'est concret : configurer un routeur, 
@@ -56,10 +56,10 @@
 
     <!-- ===================== CTA FINAL ===================== -->
     <div class="bloc-cta">
-        <p>Je cherche une <strong>alternance à partir de septembre 2026</strong> dans les domaines réseaux, systèmes ou cybersécurité.</p>
+        <p>Je cherche un <strong>stage du 19 avril au 25 juin 2027</strong> dans les domaines réseaux, systèmes ou cybersécurité.</p>
         <div class="actions-accueil">
             <a href="fichiers/CV_Alexis_TAHON.pdf" class="btn-action" download>📄 Télécharger mon CV</a>
-            <a href="index.php?page=contact" class="btn-action btn-cv">✉️ Écrire un message</a>
+            <a href="index.php?page=contact" class="btn-action btn-cv"><img src="fichiers/me_contacter.jpeg" alt="" class="icone-contacter"> Écrire un message</a>
         </div>
     </div>
 
