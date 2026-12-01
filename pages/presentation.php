@@ -46,9 +46,8 @@
             <div class="timeline-item timeline-item--actif">
                 <span class="timeline-date">2026 — 2027</span>
                 <div class="timeline-contenu">
-                    <h3>BUT R&amp;T — 2ème année, parcours Cybersécurité (À venir)</h3>
-                    <p>Approfondissement des architectures réseau et de la sécurité des systèmes d'information.
-                    Recherche active d'une <strong>alternance à partir de septembre 2026</strong>.</p>
+                    <h3>BUT R&amp;T — 2ème année, parcours Cybersécurité</h3>
+                    <p>Approfondissement des architectures réseau et de la sécurité des systèmes d'information.</p>
                 </div>
             </div>
 
